@@ -1,0 +1,40 @@
+@import "../../variable.scss";
+
+.episode__list {
+  margin-top: 2rem;
+  .episode__item {
+    display: flex;
+    column-gap: 2rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid $border-color;
+
+    &:last-child {
+      border: none;
+    }
+    .episode__image {
+      max-width: 200px;
+      img {
+        height: auto;
+      }
+    }
+
+    .episode__info {
+      color: $episode-season-color !important;
+      font-size: 1.6rem;
+
+      a {
+        font-size: 2rem;
+        color: $white;
+
+        &:hover {
+          color: $text-hover-yellow;
+        }
+      }
+      span {
+        display: flex;
+        column-gap: 0.6rem;
+        margin-top: 1.2rem;
+      }
+    }
+  }
+}

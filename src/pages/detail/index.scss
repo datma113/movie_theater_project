@@ -1,0 +1,336 @@
+@import "../../variable.scss";
+
+.detail {
+  position: relative;
+  .detail__backdrop {
+    height: 600px;
+    position: relative;
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    &::after {
+      position: absolute;
+      content: "";
+      width: 100%;
+      height: 100%;
+      background-color: rgba(2, 13, 24, 0.75);
+      top: 0;
+      right: 0;
+      left: 0;
+      bottom: 0;
+    }
+  }
+
+  .detail__info {
+    width: 100%;
+
+    padding: 1rem 6rem;
+    padding-bottom: 4rem;
+    position: relative;
+    margin-top: -300px;
+    display: flex;
+    column-gap: 6rem;
+
+    @include tablet {
+      display: block;
+      padding: 1rem 2rem;
+    }
+
+    @include mobile {
+      display: block;
+      padding: 1rem 2rem;
+    }
+
+    @include mobile-sm {
+      display: block;
+      padding: 1rem 2rem;
+    }
+
+    .detail__info-left {
+      .detail__poster {
+        width: 240px;
+        height: 360px;
+
+        @include tablet {
+          margin: auto;
+        }
+
+        @include mobile {
+          margin: auto;
+        }
+
+        @include mobile-sm {
+          margin: auto;
+        }
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+
+      .btn {
+        display: flex;
+        color: $white;
+        background-color: #dd003f;
+        font-size: 2rem;
+        width: 100%;
+        height: 50px;
+        align-items: center;
+        justify-content: center;
+        column-gap: 1.6rem;
+        margin-top: 3rem;
+        border-radius: 4px;
+      }
+    }
+
+    .detail__info-right {
+      color: $white;
+      flex: 1;
+      overflow: hidden;
+      h1 {
+        @include tablet {
+          text-align: center;
+          margin-top: 3rem;
+        }
+
+        @include mobile {
+          text-align: center;
+          margin-top: 3rem;
+        }
+
+        @include mobile-sm {
+          text-align: center;
+          margin-top: 3rem;
+        }
+        font-size: 5rem;
+        font-weight: 400;
+      }
+
+      .certificate {
+        @include tablet {
+          text-align: center;
+          margin-left: auto;
+          margin-right: auto;
+          display: table;
+        }
+
+        @include mobile {
+          text-align: center;
+          margin-left: auto;
+          margin-right: auto;
+          display: table;
+        }
+
+        @include mobile-sm {
+          text-align: center;
+          margin-left: auto;
+          margin-right: auto;
+          display: table;
+        }
+
+        padding: 0.4rem 0.6rem;
+        background-color: #363636;
+        font-weight: 600;
+        font-size: 1.3rem;
+        margin-top: 4rem;
+        display: inline-block;
+      }
+
+      .rate {
+        display: flex;
+        align-items: center;
+        margin-top: 2rem;
+        font-size: 1.3rem;
+        column-gap: 1.6rem;
+
+        @include tablet {
+          justify-content: center;
+        }
+
+        @include mobile {
+          justify-content: center;
+        }
+
+        @include mobile-sm {
+          justify-content: center;
+        }
+        svg {
+          width: 45px;
+        }
+        p {
+          font-size: 1.6rem;
+          font-weight: 600;
+        }
+      }
+
+      .btn-block {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 2rem;
+
+        @include tablet {
+          flex-direction: column;
+          row-gap: 2rem;
+        }
+
+        @include mobile {
+          flex-direction: column;
+          row-gap: 2rem;
+        }
+
+        @include mobile-sm {
+          flex-direction: column;
+          row-gap: 2rem;
+        }
+
+        .btn-block-right {
+          display: flex;
+          gap: 1rem;
+        }
+
+        .btn {
+          display: flex;
+          align-items: center;
+          column-gap: 0.8rem;
+          padding: 1rem 1.6rem;
+          font-size: 1.6rem;
+          max-width: 400px;
+          border-radius: 4px;
+          line-height: 0;
+          cursor: pointer;
+          svg {
+            width: 20px;
+            height: 20px !important;
+            height: auto;
+          }
+          p {
+            white-space: nowrap;
+          }
+        }
+
+        .btn.btn--bg-blue {
+          background-color: #3273dc;
+          border: none;
+          color: $white;
+          svg {
+            fill: $white;
+          }
+          &:hover {
+            background-color: #276cda;
+          }
+        }
+
+        .btn.btn--outline-blue {
+          background-color: transparent;
+          border: 1px solid #3298dc;
+          color: #3298dc;
+
+          svg {
+            fill: $white;
+          }
+          &:hover {
+            background-color: #3298dc;
+            color: $white;
+          }
+        }
+
+        .btn.btn--outline-white {
+          background-color: transparent;
+          border: 1px solid $white;
+          color: $white;
+          font-size: 1.4rem;
+          border-radius: 50px;
+        }
+
+        .btn-block-left {
+          display: flex;
+          align-items: center;
+          column-gap: 1.6rem;
+
+          @include mobile-sm {
+            flex-direction: column;
+            row-gap: 2rem;
+            justify-content: center;
+          }
+        }
+      }
+
+      .detail__info-text {
+        margin-top: 5rem;
+        .detail__info-basic {
+          display: flex;
+          align-items: center;
+          font-size: 1.6rem;
+
+          @include tablet {
+            justify-content: center;
+          }
+
+          @include mobile {
+            justify-content: center;
+          }
+
+          @include mobile-sm {
+            justify-content: center;
+          }
+
+          .basic-info {
+            p {
+              width: 120px;
+              color: #7a7a7a;
+              margin-top: 0.6rem;
+              text-transform: uppercase;
+              margin-right: 20px;
+            }
+          }
+
+          .basic-info-data {
+            p {
+              margin-top: 0.6rem;
+              color: $white;
+              font-weight: 600;
+              text-transform: uppercase;
+              display: block;
+              -webkit-user-select: none; /* Chrome all / Safari all */
+              -moz-user-select: none; /* Firefox all */
+              -ms-user-select: none; /* IE 10+ */
+              user-select: none; /* Likely future */
+            }
+          }
+        }
+
+        .detail__info-story {
+          margin-top: 4rem;
+          font-size: 1.6rem;
+          color: $white;
+        }
+      }
+
+      .detail__info-cast,
+      .detail__info-trailer,
+      .detail__info-similar,
+      .detai__info-season,
+      .detail__info-episode {
+        margin-top: 3rem;
+        font-size: 1.3rem;
+      }
+
+      .detail__info-similar {
+        // height: 350px;
+      }
+
+      .detai__info-season,
+      .detail__info-episode {
+        h2 {
+          font-size: 1.6rem;
+          text-transform: uppercase;
+        }
+      }
+    }
+  }
+}

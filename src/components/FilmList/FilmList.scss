@@ -1,0 +1,28 @@
+@import "../../variable.scss";
+
+.film-list {
+  display: block;
+  row-gap: 2rem;
+  width: 100%;
+}
+
+.film-list--grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-column-gap: 2rem;
+  grid-row-gap: 3rem;
+
+  @include tablet {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @include mobile {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include mobile-sm {
+    display: flex;
+    flex-direction: column;
+    column-gap: 2rem;
+  }
+}
